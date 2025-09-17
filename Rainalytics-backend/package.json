@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@nestjs/mongoose": "^11.0.3",
+    "bcrypt": "^6.0.0",
+    "mongoose": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+1) Connect Login and Signup to Backend
+2) Make a Proper Calculate Backend and not just an internal Next api file
+3) Make a Proper API for the Backend
+4) Use nestjs and mongodb for backend and database
+5) Use localStorage for user data
